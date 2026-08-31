@@ -1,0 +1,1 @@
+const country = Payku.forCountry(); const paymentMethods = country.paymentMethods.list(); paymentMethods.forEach((method) => { if (!method.currency) method.currency = 'clp'; // default to CLP if no currency is provided });
